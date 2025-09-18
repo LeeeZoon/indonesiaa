@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rehan-XI PPLG 1</title>
+</head>
+    <script>
+    const navbar = document.getElementById('navbar');
+
+    // Jika kursor keluar dari area navbar
+    navbar.addEventListener('mouseleave', () => {
+      navbar.classList.add('fade');
+    });
+
+    // Jika kursor masuk ke navbar
+    navbar.addEventListener('mouseenter', () => {
+      navbar.classList.remove('fade');
+    });
+  </script>
+<body>
+<div class="content">
+    <div class="navbar">
+            <div class="navbar_left">
+                <img src="Logo Lesserafim.png" alt="ga ada cuy" width="75">
+            </div>
+        <div class="navbar_right"> 
+            <a href="home.html">Home</a>
+            <a href="anouncement.html">Anouncement</a>
+            <a href="profile.html">Member</a>
+        </div>
+    </div>   
+</div>
+
+
+    <video id="video"poster= "assets-thumbnail" autoplay loop  >
+        <source src="LE SSERAFIM (르세라핌) ‘Kawaii (Prod. Gen Hoshino)’ FILM - Another Take.mp4" >
+    </video>
+
+    
+   
+
+    <footer>
+        ©copyright Rehan-XI
+    </footer>
+    
+</body>
+</html>
